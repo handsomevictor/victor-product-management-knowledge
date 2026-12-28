@@ -1,0 +1,13 @@
+{
+  "name": "victor-product-management-knowledge",
+  "private": true,
+  "type": "module",
+  "description": "Static course site",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "dependencies": {
+    "katex": "^0.19.2",
+    "markdown-it": "^15.2.1"
+  }
+}

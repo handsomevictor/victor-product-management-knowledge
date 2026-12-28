@@ -1,0 +1,272 @@
+{
+ "site": "Product Management 从 0 到 1",
+ "parts": [
+  {
+   "id": "A",
+   "title": "PM 是什么",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "A1", "title": "Product Manager 做什么，不做什么", "type": "concept", "level": 1},
+      {"id": "A2", "title": "PM 的不同类型：消费类，B2B，Platform 和 API，数据产品，AI，Growth", "type": "concept", "level": 1},
+      {"id": "A3", "title": "PM 和相近角色的区别：Product Owner，Project Manager，Program Manager，Product Marketing Manager", "type": "concept", "level": 1},
+      {"id": "A4", "title": "PM 的能力地图：产品执行，客户洞察，产品策略，影响他人", "type": "concept", "level": 1},
+      {"id": "A5", "title": "产品的生命周期", "type": "concept", "level": 1},
+      {"id": "A6", "title": "产品团队怎样工作：PM，设计，工程，数据，销售，客户成功", "type": "concept", "level": 1}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "发现问题",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "B1", "title": "问题和解决方案的区别", "type": "concept", "level": 2},
+      {"id": "B2", "title": "用户研究：怎样做用户访谈，以及访谈里的常见错误", "type": "concept", "level": 2},
+      {"id": "B3", "title": "Jobs to Be Done", "type": "framework", "level": 2},
+      {"id": "B4", "title": "市场的细分（Segmentation）和目标客户", "type": "concept", "level": 2},
+      {"id": "B5", "title": "市场规模的估算：TAM，SAM，SOM", "type": "metric", "level": 2},
+      {"id": "B6", "title": "竞争分析", "type": "framework", "level": 2},
+      {"id": "B7", "title": "Value Proposition", "type": "framework", "level": 2},
+      {"id": "B8", "title": "产品的四种风险：价值，可用性，可行性，商业可行性", "type": "framework", "level": 2},
+      {"id": "B9", "title": "持续的 Discovery 和 Opportunity Solution Tree", "type": "framework", "level": 2},
+      {"id": "B10", "title": "怎样验证一个想法：Prototype 和 MVP", "type": "concept", "level": 2}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "UX 和设计基础",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "C1", "title": "User Journey", "type": "concept", "level": 1},
+      {"id": "C2", "title": "Wireframe 和 Prototype", "type": "concept", "level": 1},
+      {"id": "C3", "title": "Usability Testing", "type": "concept", "level": 1},
+      {"id": "C4", "title": "PM 需要知道的设计原则", "type": "concept", "level": 1},
+      {"id": "C5", "title": "API 和开发者工具的“用户体验”（Developer Experience）", "type": "concept", "level": 1}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "指标",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "D1", "title": "什么是好的指标：Vanity Metric 和 Actionable Metric", "type": "concept", "level": 3},
+      {"id": "D2", "title": "North Star Metric 和 Metric Tree", "type": "framework", "level": 3},
+      {"id": "D3", "title": "Funnel 和 Conversion Rate", "type": "metric", "level": 3},
+      {"id": "D4", "title": "AARRR 框架", "type": "framework", "level": 3},
+      {"id": "D5", "title": "Activation", "type": "metric", "level": 3},
+      {"id": "D6", "title": "Retention 和 Cohort 分析", "type": "metric", "level": 3},
+      {"id": "D7", "title": "DAU，WAU，MAU 和 Stickiness", "type": "metric", "level": 3},
+      {"id": "D8", "title": "Churn：客户的 Churn 和收入的 Churn", "type": "metric", "level": 3},
+      {"id": "D9", "title": "MRR 和 ARR", "type": "metric", "level": 3},
+      {"id": "D10", "title": "NRR（Net Revenue Retention）和 GRR（Gross Revenue Retention）", "type": "metric", "level": 3},
+      {"id": "D11", "title": "LTV 和 CAC，LTV/CAC，Payback Period", "type": "metric", "level": 3},
+      {"id": "D12", "title": "Unit Economics 和 Gross Margin", "type": "metric", "level": 3},
+      {"id": "D13", "title": "用户满意度的指标：NPS，CSAT", "type": "metric", "level": 3},
+      {"id": "D14", "title": "Guardrail Metric 和 Counter Metric", "type": "concept", "level": 3},
+      {"id": "D15", "title": "指标怎样被操纵，以及 Goodhart's Law", "type": "concept", "level": 3},
+      {"id": "D16", "title": "怎样做一个指标的 Dashboard", "type": "doc", "level": 3}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "实验",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "E1", "title": "为什么需要实验：Correlation 不是 Causation", "type": "concept", "level": 3},
+      {"id": "E2", "title": "A/B Testing 的设计", "type": "concept", "level": 3},
+      {"id": "E3", "title": "样本量和 Statistical Power", "type": "concept", "level": 3},
+      {"id": "E4", "title": "Statistical Significance，p-value 和 Confidence Interval", "type": "concept", "level": 3},
+      {"id": "E5", "title": "常见的错误：Peeking，Multiple Testing，Novelty Effect，Sample Ratio Mismatch", "type": "concept", "level": 3},
+      {"id": "E6", "title": "用户数量很少时怎么办（B2B 的常见情况）", "type": "concept", "level": 3},
+      {"id": "E7", "title": "不能做实验时的方法（入门）", "type": "concept", "level": 3}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "策略，优先级和路线图",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "F1", "title": "Product Vision 和 Product Strategy", "type": "concept", "level": 2},
+      {"id": "F2", "title": "OKR", "type": "framework", "level": 2},
+      {"id": "F3", "title": "优先级的框架：RICE，Kano，Cost of Delay，以及其他", "type": "framework", "level": 2},
+      {"id": "F4", "title": "Roadmap", "type": "doc", "level": 2},
+      {"id": "F5", "title": "怎样说“不”", "type": "concept", "level": 2},
+      {"id": "F6", "title": "Technical Debt 和平台的投入", "type": "concept", "level": 2}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "执行",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "G1", "title": "PRD", "type": "doc", "level": 2},
+      {"id": "G2", "title": "User Story 和 Acceptance Criteria", "type": "doc", "level": 2},
+      {"id": "G3", "title": "Agile，Scrum 和 Kanban（PM 需要知道的部分）", "type": "framework", "level": 2},
+      {"id": "G4", "title": "和工程师的合作：估算，范围，取舍", "type": "concept", "level": 2},
+      {"id": "G5", "title": "产品的质量和发布的检查", "type": "concept", "level": 2},
+      {"id": "G6", "title": "发布：Feature Flag，分阶段发布", "type": "concept", "level": 2},
+      {"id": "G7", "title": "Post-mortem 和复盘", "type": "doc", "level": 2}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "title": "商业模式，定价和商业论证",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "H1", "title": "常见的商业模式", "type": "concept", "level": 3},
+      {"id": "H2", "title": "Network Effect", "type": "concept", "level": 3},
+      {"id": "H3", "title": "平台和 Marketplace", "type": "concept", "level": 3},
+      {"id": "H4", "title": "护城河（Moat）", "type": "framework", "level": 3},
+      {"id": "H5", "title": "定价的基础：成本，竞争，价值", "type": "concept", "level": 3},
+      {"id": "H6", "title": "Willingness to Pay 怎样估计", "type": "concept", "level": 3},
+      {"id": "H7", "title": "定价的模式：按座位，按用量，分级，Freemium，混合", "type": "concept", "level": 3},
+      {"id": "H8", "title": "Price Discrimination 和 Packaging", "type": "concept", "level": 3},
+      {"id": "H9", "title": "Business Case 和简单的财务模型", "type": "doc", "level": 3},
+      {"id": "H10", "title": "Build，Buy 或 Partner", "type": "framework", "level": 3}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I",
+   "title": "Go-to-Market",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "I1", "title": "Positioning 和 Messaging", "type": "framework", "level": 2},
+      {"id": "I2", "title": "Sales-Led Growth 和 Product-Led Growth", "type": "concept", "level": 2},
+      {"id": "I3", "title": "销售渠道", "type": "concept", "level": 2},
+      {"id": "I4", "title": "Sales Enablement：PM 怎样支持销售", "type": "concept", "level": 2},
+      {"id": "I5", "title": "Launch 的计划", "type": "doc", "level": 2},
+      {"id": "I6", "title": "Customer Success 和续约", "type": "concept", "level": 2}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "J",
+   "title": "影响他人",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "J1", "title": "Stakeholder Management", "type": "concept", "level": 1},
+      {"id": "J2", "title": "没有权力时怎样领导", "type": "concept", "level": 1},
+      {"id": "J3", "title": "Managing Up", "type": "concept", "level": 1},
+      {"id": "J4", "title": "产品的写作：怎样写一份清楚的文档", "type": "concept", "level": 1},
+      {"id": "J5", "title": "怎样做一次产品的演示和汇报", "type": "concept", "level": 1}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K",
+   "title": "B2B，API 和数据产品",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "K1", "title": "B2B 和消费类产品的根本区别", "type": "concept", "level": 3},
+      {"id": "K2", "title": "企业的采购流程：谁参与，为什么慢", "type": "concept", "level": 3},
+      {"id": "K3", "title": "B2B 的指标：哪些消费类的指标不适用，用什么代替", "type": "metric", "level": 3},
+      {"id": "K4", "title": "API 作为产品", "type": "concept", "level": 3},
+      {"id": "K5", "title": "Developer Journey 和它的指标：Time to First Call 和 Activation", "type": "metric", "level": 3},
+      {"id": "K6", "title": "API 的设计对产品的影响：版本，向后兼容，Rate Limit，文档", "type": "concept", "level": 3},
+      {"id": "K7", "title": "SLA，SLO 和可靠性作为产品的一部分", "type": "metric", "level": 3},
+      {"id": "K8", "title": "数据作为产品：覆盖范围，质量，时效，一致性", "type": "concept", "level": 3},
+      {"id": "K9", "title": "数据产品的质量怎样衡量", "type": "metric", "level": 3},
+      {"id": "K10", "title": "数据的授权（Licensing）：Display 和 Non-Display，内部使用和 Redistribution，Derived Data", "type": "concept", "level": 3},
+      {"id": "K11", "title": "数据产品的定价", "type": "concept", "level": 3},
+      {"id": "K12", "title": "合规和安全对产品的影响", "type": "concept", "level": 3}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L",
+   "title": "AI 产品",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "L1", "title": "AI 产品和传统软件的根本区别：输出不确定", "type": "concept", "level": 3},
+      {"id": "L2", "title": "PM 需要懂的 AI 基础", "type": "concept", "level": 3},
+      {"id": "L3", "title": "什么问题适合用 AI 解决", "type": "concept", "level": 3},
+      {"id": "L4", "title": "延迟，成本和质量的取舍", "type": "concept", "level": 3},
+      {"id": "L5", "title": "模型的选择，以及 Prompt、RAG 和 Fine-tuning 的选择（从产品的角度）", "type": "concept", "level": 3},
+      {"id": "L6", "title": "Eval（一）：为什么需要，以及“Eval”这个词的几种不同含义", "type": "concept", "level": 3},
+      {"id": "L7", "title": "Eval（二）：Error Analysis", "type": "framework", "level": 3},
+      {"id": "L8", "title": "Eval（三）：Golden Dataset", "type": "concept", "level": 3},
+      {"id": "L9", "title": "Eval（四）：代码检查，人工评审，LLM-as-Judge，线上实验", "type": "concept", "level": 3},
+      {"id": "L10", "title": "Eval（五）：怎样知道 LLM Judge 可以信任", "type": "metric", "level": 3},
+      {"id": "L11", "title": "一份 Eval 计划的文档样例", "type": "doc", "level": 3},
+      {"id": "L12", "title": "AI 产品的指标", "type": "metric", "level": 3},
+      {"id": "L13", "title": "AI 产品的成本模型（Token，Inference）", "type": "metric", "level": 3},
+      {"id": "L14", "title": "AI 产品的定价：按座位，按用量，按结果，混合", "type": "concept", "level": 3},
+      {"id": "L15", "title": "为不确定的输出做设计：Human-in-the-Loop，Fallback，怎样显示不确定性", "type": "concept", "level": 3},
+      {"id": "L16", "title": "Guardrails，安全和合规", "type": "concept", "level": 3},
+      {"id": "L17", "title": "Agent 产品的特殊问题", "type": "concept", "level": 3},
+      {"id": "L18", "title": "上线之后：监控和持续改进", "type": "concept", "level": 3}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "案例",
+   "groups": [
+    {
+     "title": "",
+     "chapters": []
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "title": "练习和面试题",
+   "groups": [
+    {
+     "title": "",
+     "chapters": [
+      {"id": "N1", "title": "Product Sense 类的题", "type": "practice", "level": "practice"},
+      {"id": "N2", "title": "指标类的题", "type": "practice", "level": "practice"},
+      {"id": "N3", "title": "执行类的题", "type": "practice", "level": "practice"},
+      {"id": "N4", "title": "策略类的题", "type": "practice", "level": "practice"},
+      {"id": "N5", "title": "估算类的题", "type": "practice", "level": "practice"},
+      {"id": "N6", "title": "AI 产品类的题", "type": "practice", "level": "practice"}
+     ]
+    }
+   ]
+  }
+ ]
+}
